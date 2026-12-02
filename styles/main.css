@@ -758,7 +758,7 @@ header a:focus {
 
 /* TABLET */
 
-@media (max-width: 1100px) {
+@media screen and (max-width: 1100px) {
     header {
         padding-inline: 4%;
     }
@@ -787,65 +787,63 @@ header a:focus {
 
 /* MOBILE */
 
-@media (max-width: 767px) {
+@media screen and (max-width: 767px) {
     header {
         padding-inline: 20px;
     }
 
-    @media (max-width: 767px) {
-        .menu-toggle {
-            display: block;
-            width: 44px;
-            height: 44px;
-            border: 0;
-            background: transparent;
-            color: var(--black);
-            font-size: 30px;
-            line-height: 1;
-            cursor: pointer;
-        }
+    .menu-toggle {
+        display: block;
+        width: 44px;
+        height: 44px;
+        border: 0;
+        background: transparent;
+        color: var(--black);
+        font-size: 30px;
+        line-height: 1;
+        cursor: pointer;
+    }
 
-        .menu-toggle::before {
-            content: "☰";
-        }
+    .menu-toggle::before {
+        content: "☰";
+    }
 
-        .menu-toggle[aria-expanded="true"]::before {
-            content: "×";
-        }
+    .menu-toggle[aria-expanded="true"]::before {
+        content: "×";
+    }
 
-        header nav {
-            position: absolute;
-            top: 100%;
-            left: 0;
-            width: 100%;
-            padding: 16px 20px 28px;
-            background-color: var(--pink);
-        }
+    header nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 16px 20px 28px;
+        background-color: var(--pink);
+    }
 
-        .menu-toggle[aria-expanded="false"]+nav {
-            display: none;
-        }
+    .menu-toggle[aria-expanded="false"]+nav {
+        display: none;
+    }
 
-        header.menu-open {
-            background-color: var(--pink);
-        }
+    header.menu-open {
+        background-color: var(--pink);
+    }
 
-        header nav ul {
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 16px;
-        }
+    header nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
 
-        header nav a {
-            padding: 4px 0;
-            font-family: 'Anton', sans-serif;
-            font-size: 30px;
-            font-weight: 400;
-        }
+    header nav a {
+        padding: 4px 0;
+        font-family: 'Anton', sans-serif;
+        font-size: 30px;
+        font-weight: 400;
+    }
 
-        header nav a:hover {
-            background-color: var(--yellow);
-        }
+    header nav a:hover {
+        background-color: var(--yellow);
     }
 
     .hero-content {

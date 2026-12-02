@@ -456,7 +456,7 @@ header :focus-visible {
 
 /* TABLET */
 
-@media (max-width: 1100px) {
+@media screen and (max-width: 1100px) {
     header {
         padding-inline: 4%;
     }
@@ -511,7 +511,7 @@ header :focus-visible {
 
 /* MOBILE */
 
-@media (max-width: 767px) {
+@media screen and (max-width: 767px) {
     header {
         padding-inline: 20px;
     }
